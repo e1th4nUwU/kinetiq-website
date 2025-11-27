@@ -1,0 +1,1146 @@
+
+
+
+Título del trabajo: 
+Entrega Final de la empresa “KINETIQ”
+
+
+          Integrantes: 
+Campos Urbina Andrea
+Jimenez Alejandres Melisa Ixchel 
+Ramírez Domínguez Karla Jazmín 
+Olivares López Braulio Humberto
+Treviño Selles Jorge Eithan 
+
+Asignatura: Desarrollo empresarial 
+
+Grupo: 6
+
+Nombre del profesor: Ing. Andrea Paola Dorado Díaz 
+
+Semestre: 2026-1
+
+Empresa: KINETIQ 
+       
+Fecha de entrega: 25 de Noviembre de 2025
+
+DESARROLLO EMPRESARIAL ENTREGA FINAL 
+
+PROBLEMÁTICA
+
+Buscamos resolver la creciente dependencia de dispositivos inteligentes que demandan carga constante, lo cual genera un consumo energético elevado y produce residuos electrónicos derivados del uso masivo de baterías externas y cargadores desechables. Esta problemática no solo impacta el medio ambiente, sino que también limita la movilidad y autonomía de los usuarios en espacios públicos como universidades.
+
+
+
+ODS
+Nuestro proyecto se vincula principalmente con tres Objetivos de Desarrollo Sostenible:
+ODS 9 (Industria, Innovación e Infraestructura): Promovemos la innovación tecnológica nacional mediante infraestructura sostenible que impulse el desarrollo universitario.
+ODS 12 (Producción y Consumo Responsables): Reducimos el consumo energético y la huella de carbono al eliminar la necesidad de baterías externas, fomentando energía limpia y diseños sostenibles.
+ODS 4 (Educación de Calidad): Inspiramos a estudiantes a emprender e innovar, aplicando sus conocimientos en soluciones prácticas que beneficien a su comunidad.
+
+Elegimos este problema porque como estudiantes somos testigos directos de la dificultad para mantener nuestros dispositivos cargados durante largas jornadas académicas. Reconocemos que esta necesidad cotidiana representa una oportunidad para generar un impacto positivo en múltiples niveles: ambiental, al reducir residuos electrónicos; social, al mejorar la experiencia universitaria; y educativo, al demostrar cómo la innovación tecnológica puede contribuir al desarrollo sostenible. Creemos firmemente que las soluciones más efectivas nacen de problemas reales que vivimos día a día.
+
+
+
+
+
+
+
+
+
+
+MODELO CANVAS
+
+
+
+INVESTIGACIÓN DE FUENTES PRIMARIAS
+
+El cuestionario empleado para la entrevista es le siguiente: 
+
+Edad
+Sexo
+Ocupación
+¿Cuál es tu perfil al responder esta encuesta?
+¿Actualmente usas algún dispositivo inteligente?
+¿Qué es lo que más valoras en un dispositivo inteligente?
+¿Cuál es tu mayor frustración con los dispositivos inteligentes que usas?
+¿Consideras que la batería es uno de los principales problemas que se tiene para tus dispositivos inteligentes?
+¿Consideras que antes o después de tus actividades los espacios son aptos para cargar tus dispositivos?
+¿En qué rango de precio considerarías razonable a la hora de invertir en algún dispositivo inteligente que complemente con tus actividades?
+¿Qué tan seguido crees que es viable cambiar de dispositivo cada wue ya no tiene el rendimiento que tú necesitas?
+¿Crees que las actividades que realizas influyen en la durabilidad de tus dispositivos?
+Al realizar, ¿qué actividades usas frecuentemente tus dispositivos?
+¿A qué actividad al aire libre crees que se deben adaptar sus dispositivos inteligentes?
+¿Qué otro tipo de producto con características sustentables y autonomía energética considerarías útil incorporar en tu entorno personal e institucional?
+
+
+Resultados del cuestionario
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Análisis de las entrevistas realizadas y hallazgos. 
+Este análisis consolida los resultados de una encuesta realizada a 20-21 participantes, conformada principalmente por jóvenes estudiantes (30%) y deportistas, con una distribución equilibrada entre clientes potenciales (55%) y expertos del sector (45%).
+Problemas Principales Identificados:
+Las frustraciones más significativas de los usuarios se concentran en dos áreas críticas: la duración limitada de la batería (61.9%) y el precio elevado de los dispositivos (61.9%). De manera destacada, un 71.4% de los encuestados señala la batería como el problema más urgente, agravado por la dificultad constante de encontrar lugares disponibles para cargar sus dispositivos durante sus actividades diarias.
+Patrones de Uso y Preferencias:
+Los dispositivos inteligentes se utilizan predominantemente para entrenamiento deportivo (66.7%) y monitoreo de salud (61.9%). Las características más valoradas por los usuarios son la precisión en el monitoreo (71.4%) y la duración prolongada de la batería (71.4%). Dado que las actividades al aire libre como correr y senderismo son altamente populares entre este grupo, la resistencia del dispositivo y su autonomía energética resultan factores cruciales para la satisfacción del usuario.
+Interés en Soluciones Innovadoras:
+Se detectó un interés considerable en productos con autonomía energética, específicamente en tecnologías como cargadores solares portátiles, relojes inteligentes que se recargan mediante movimiento cinético, y audífonos con estuches de carga solar. El rango de precio considerado más accesible y atractivo para este tipo de productos innovadores se ubica entre $1,500 y $3,499 pesos mexicanos.
+Fotografías con los entrevistados.
+
+
+
+
+
+
+
+
+
+
+Lista y perfil de los entrevistados. 
+
+Nombre
+Edad
+Sexo
+Ocupación
+Ángel Sánchez
+20
+Masculino
+Estudiante, deportista
+Diego Araiza
+21
+Masculino
+Estudiante, deportista
+Miguel Serrano
+34
+Masculino
+Investigador, docente
+Azul Magalli
+23
+Mujer
+Estudiante
+Angel emir Hernández
+22
+Hombre
+Estudiante
+Chat GPT
+No aplica
+No aplica
+IA
+Ramírez Morales Frida Angélica
+22
+Femenino
+Estudiante
+Jorge Eithan Treviño Selles
+22
+Masculino
+Estudiante / Ingeniero
+Lourdes Urbina Ortega
+41
+Femenino
+Ama de casa
+Gemini
+23
+No aplica
+Asistente de IA
+Chat GPT
+1
+NA
+IA generativa
+Emilio Bustos Calvo
+19
+Masculino
+Estudiante
+Marlon Imanol Quintana Martinez
+23
+Masculino
+Estudiante de Industrial
+Benjamin
+18
+Masculino
+Estudiante
+Maria Isabel Cedeño Jimenez
+55
+Mujer
+Licenciada en Nutrición aplicada y Licenciada en administración
+Diana Laura Lozano
+23
+Femenino
+Recién egresada
+Iker Márquez Andrade
+19
+Masculino
+Estudiante
+Gabriel islas
+19 años
+Masculino
+Estudiante de danza clásica
+Gemini Pro (simula ser hombre)
+25 años
+Masculino
+Ingeniero en software
+Chat gpt
+Indefinido
+Indefinido
+Inteligencia artificial como nutriólogo-deportista
+Adamari
+20
+Femenino
+Estudiante
+
+
+
+
+INVESTIGACIÓN EN FUENTES SECUNDARIAS
+
+Se realizó una investigación a profundidad sobre la parte tecnológica incluída en el reloj, es decir, la parte tanto del software como del hardware encargada de realizar todas las funcionalidades del smartwatch. Para esto nos adentramos en diferentes técnicas para poder transformar la energía cinética producida por el cuerpo humano en energía eléctrica capaz de suministrar todos los recursos necesarios al reloj para su correcto funcionamiento.
+
+Generación de energía: transformación de energía cinética a eléctrica
+
+Para un reloj inteligente que se recarga con el movimiento, una parte fundamental es el sistema de energyharvesting (captura de energía) desde el movimiento humano. Aquí algunos puntos técnicos importantes:
+
+Mecanismos de harvest piezoeléctrico
+
+El uso de materiales piezoeléctricos para capturar las vibraciones o deformaciones mecánicas del cuerpo es una estrategia bien estudiada. Por ejemplo, se pueden integrar elementos piezoeléctricos (como parches) que se doblan o se estresan con el movimiento del brazo o el pulso, generando una pequeña corriente eléctrica. 
+
+Hay una revisión reciente que analiza los avances en recolección de energía piezoeléctrica específicamente para wearables: diseño de materiales, estructuras y aplicaciones. 
+
+Uno de los retos técnicos es que muchos harvesters piezoeléctricos funcionan bien a frecuencias específicas (“resonancia”), pero el movimiento humano es muy variable (no tiene siempre la misma frecuencia), por lo que el diseño debe optimizar para un ancho de banda útil mayor o usar técnicas de adaptación. 
+
+Otras tecnologías de “energy harvesting”
+
+Triboelectric nanogenerators (TENG): estos dispositivos convierten energía mecánica en electricidad mediante el efecto triboeléctrico (fricción entre materiales), y han sido explorados para recolección de energía de movimientos humanos. 
+
+Generadores electromagnéticos de vibración: por ejemplo, un imán que oscila dentro de una bobina cuando el usuario se mueve, generando corriente por inducción. 
+
+Como alternativa de almacenamiento mecánico, existen tecnologías como volantes de inercia (flying wheels), aunque pueden ser grandes para un wearable, pero teóricamente la idea es almacenar energía cinética rotacional para liberarla luego. 
+
+En contexto de wearables, también se ha estudiado la conversión acoplada electromecánica: se modelan matemáticamente los harvesters para maximizar el rendimiento con base en las condiciones reales de movimiento humano
+
+Aunado a la conversión de energía, consideramos prudente realizar otros campos de investigación sobre la energía que se utilizará en el reloj.
+
+Gestión de la energía
+
+No basta con generar energía: necesitas circuitos que conviertan y regulen la energía para almacenarla (por ejemplo, en supercondensadores o baterías recargables).
+
+En prototipos reales de wearables, se ha demostrado que con piezoeléctricos en la muñeca, los niveles de energía recolectados son pequeños. Por ejemplo, en un estudio se registró que solo 5 minutos de movimiento permitían generar entre 1.75 mJ y 2.98 mJ, lo que traduce en segundos adicionales de uso de la batería. 
+
+Otro desafío es la eficiencia: optimizar el acoplamiento entre el movimiento (entrada mecánica), el harvester, y el circuito de carga.
+
+Materiales y diseño
+
+Los materiales piezoeléctricos deben ser flexibles, durables y biocompatibles para integrarse en una correa o carcasa de smartwatch.
+
+Se pueden usar microelectrónica (MEMS) piezoeléctrica para reducir tamaño: los dispositivos piezo-MEMS permiten tener estructuras muy pequeñas que generen energía a partir de estrés mecánico. 
+
+Hay también diseños híbridos: por ejemplo, combinaciones de piezoeléctrico + piroeléctrico con ferrofluidos para maximizar la recolección bajo distintas condiciones
+
+Uso de Machine Learning (ML) para mejorar el entrenamiento y la salud
+
+Dado que tu reloj mide signos vitales y está pensado para deportistas, el machine learning (aprendizaje automático) puede ser muy valioso para extraer valor de los datos y ofrecer funciones inteligentes.
+
+Monitoreo y detección de anomalías de salud
+
+Se pueden usar modelos de detección de anomalías para identificar patrones inusuales en los signos vitales (por ejemplo, frecuencia cardíaca, variabilidad de frecuencia cardíaca, saturación de oxígeno), lo que podría alertar al usuario sobre posibles problemas de salud. Hay frameworks diseñados para wearables que detectan anomalías en tiempo real. 
+
+Estudios recientes han desarrollado sistemas para detección de riesgos (por ejemplo, sepsis) usando redes neuronales “tiny” (ligeras) que corren directamente en dispositivos de bajo consumo (on-device). 
+
+También se ha propuesto una arquitectura de cuatro niveles para wearables con IA: sensores + aprendizaje (transformers, LSTM, CNN) + control adaptativo + seguridad. 
+
+Personalización del entrenamiento
+
+Con ML puedes analizar los datos de cada usuario (frecuencia cardíaca, niveles de actividad, recuperación) para generar rutinas de entrenamiento personalizadas y adaptativas. Por ejemplo, ajustar la intensidad, duración o descanso según el estado fisiológico actual.
+
+Hay reseñas científicas que muestran cómo los wearables personalizados con ML pueden ofrecer recomendaciones más precisas y adaptadas al usuario. 
+
+Además, el aprendizaje federado (federated learning) permite entrenar modelos personalizados sin comprometer la privacidad de los datos: los datos de usuarios no se envían centralmente, sino que se entrena el modelo en el dispositivo y se comparten solo parámetros. Un marco muy citado es FedHealth, que combina federated learning y transfer learning para wearables de salud. 
+
+Otra línea reciente es el “split learning” combined con federated learning, para reconocimiento de actividad con modelos más ligeros pero seguros y privados. 
+
+Medición y mejora de la calidad de señal
+
+En wearables hay ruido, artefactos (movimiento, sudor, cambios de posición). El ML se puede usar para filtrar el ruido y mejorar la calidad de los datos fisiológicos. Por ejemplo, la inteligencia artificial puede fusionar señales de distintos sensores (acelerómetro, PPG, giroscopio) para corregir lecturas erróneas.
+
+También es importante el “sensor fusion”: modelos de ML en el borde (edge) que operan directamente en el reloj para hacer preprocesamiento, detección rápida y reducir la necesidad de enviar todo a la nube. Hay investigaciones muy recientes que usan este enfoque. 
+
+Privacidad y seguridad
+
+Si vas a entrenar modelos con datos de salud sensibles, es esencial considerar la privacidad. Como mencioné, el aprendizaje federado es una opción, pero también debes contemplar la encriptación, control de acceso a los datos, actualizaciones seguras.
+
+Además, puedes integrar técnicas explicables: cuando el sistema detecte una anomalía, no solo generar una alerta, sino también una explicación (por ejemplo, “tu ritmo cardíaco ha variado de esta manera por …”), lo que aumenta la confianza del usuario.
+
+
+
+PROTOTIPO
+
+El prototipo de KINETIQ es una pulsera inteligente que revoluciona la forma en que los dispositivos se alimentan de energía. Su innovación principal radica en la tecnología de carga cinética: cada movimiento de la muñeca genera energía eléctrica, eliminando por completo la necesidad de cables, enchufes o baterías convencionales.
+
+Diseño y Ergonomía
+El prototipo ha sido diseñado con un enfoque en la ergonomía y la conexión natural con el cuerpo humano. Al colocarse en la muñeca con un ligero golpe, la pulsera se amolda perfectamente a su forma, garantizando comodidad y funcionalidad durante todo el día. Esta característica la convierte en el compañero ideal para actividades cotidianas, entrenamientos y uso prolongado.
+
+Características Físicas
+Color: Negro elegante, simbolizando innovación, sofisticación, juventud y movimiento
+
+Materiales: Tanto la correa como la pantalla están cubiertas por una tela transpirable y suave al tacto, permitiendo el uso continuo sin generar incomodidades o irritación en la piel. Así mismo la correra sigue el sistema “Bofetada” en la que al golpearla con la muñeca, se ajusta perfectamente al usuario. 
+
+Estilo: Diseño moderno y minimalista que refleja dinamismo y propósito tecnológico
+
+
+Imágenes del prototipo físico: 
+
+    
+
+
+Liga del video: https://www.youtube.com/watch?v=Kb_434GYXRU 
+
+Imágenes del producto:
+
+     
+
+
+
+
+Interfaz gráfica del producto
+
+
+
+
+TESTEAR
+
+Análisis de la encuesta aplicada 
+
+Forma del reloj (Diseño ergonómico): La mayoría de los usuarios prefieren formas redondas u ovaladas, asociadas con comodidad y familiaridad, especialmente en contextos deportivos.
+Color del reloj (Estética y uso intensivo): Existe una clara preferencia por colores sobrios y resistentes a la suciedad, lo cual es coherente con el uso deportivo y en exteriores.
+Carga cinética (Innovación): La carga cinética es altamente valorada, siendo un diferenciador clave del producto. Casi todos los encuestados la consideran una ventaja importante o decisiva.
+Funciones: Las alertas de ritmo y tiempo son la función más demandada para deportes acuáticos, seguidas por métricas de eficiencia como SWOLF. Esto sugiere que los usuarios buscan retroalimentación en tiempo real para mejorar su rendimiento.
+Funciones de salud: El monitoreo cardíaco es la prioridad principal, lo que indica que los usuarios valoran el control constante de su esfuerzo físico. Las funciones avanzadas también son apreciadas, pero en menor medida.
+Empaque sostenible: La sostenibilidad del empaque es altamente valorada. Más del 88% considera importante o decisivo que el empaque sea ecológico.
+Diseño del empaque: Se prefiere un diseño minimalista que reduzca el uso de materiales, lo cual refuerza el compromiso con la sostenibilidad.
+Disposición a pagar: El rango de precio más aceptado se encuentra entre $2,500 y $4,200 MXN, lo que indica una disposición a pagar por un producto con valor agregado, siempre que cumpla con las expectativas funcionales.
+
+RECOMENDACIONES PARA EL PROTOTIPO
+Diseño físico: 
+Optar por una forma redonda u ovalada, priorizando la ergonomía y la estética deportiva.
+Usar colores neutros y oscuros (negro, gris, azul marino) para la carcasa, por su resistencia visual al uso intensivo.
+Carga cinética:
+Mantener y destacar la carga por movimiento como principal innovación.
+Incluir una opción de carga de respaldo (por cable o solar) para cubrir situaciones en las que el reloj no se use por periodos prolongados.
+Funciones deportivas:
+Incorporar alertas de ritmo y tiempo como función principal para nadadores.
+Complementar con conteo de brazadas y métricas de eficiencia (SWOLF).
+Monitoreo de salud:
+Priorizar la frecuencia cardíaca continua y las zonas de entrenamiento.
+Incluir funciones complementarias como oxígeno en sangre y métricas de recuperación.
+Sostenibilidad:
+Diseñar un empaque 100% reciclable o compostable, con un enfoque compacto y funcional.
+Comunicar claramente este valor ecológico como parte de la propuesta de marca.
+Precio:
+Posicionar el producto en el rango de $2,500 a $4,200 MXN, asegurando que las funciones justifican el precio.
+Sistema operativo:
+Considerar una plataforma más abierta o compatible con Android, para permitir el acceso a más aplicaciones, como sugieren los comentarios.
+
+
+EN LOS COMENTARIOS Y HALLAZGOS ENCONTRAMOS: 
+Carga de Respaldo: Existe una preocupación clave sobre qué pasa si el reloj se deja de usar. Los usuarios sugieren "implementar otro tipo de carga, quizá también por cable" como respaldo.
+Más Aplicaciones: Hay una demanda clara de un sistema operativo más abierto, solicitando "que tenga android para usar más apps" y "acceso a otras aplicaciones".
+
+Posibles clientes conociendo el producto
+
+
+
+TIPOS DE INNOVACIÓN
+
+1. Innovación Tecnológica
+KINETIQ representa una innovación tecnológica fundamental al integrar un sistema de generación de energía cinética en un dispositivo wearable. La capacidad de convertir el movimiento natural de la muñeca en electricidad utilizable elimina completamente la dependencia de cables, enchufes y baterías convencionales. Esta tecnología redefine cómo los dispositivos inteligentes obtienen energía, pasando de un modelo pasivo (esperar a ser cargados) a uno activo (generación continua mediante uso). Es la innovación más evidente porque constituye el núcleo diferenciador del producto y la razón por la cual KINETIQ puede posicionarse como una alternativa disruptiva frente a smartwatches tradicionales.
+
+
+2. Innovación Ecológica/Sostenible
+La propuesta de KINETIQ está profundamente arraigada en la sostenibilidad ambiental. Al eliminar la necesidad de baterías externas, reducir el consumo de energía eléctrica convencional y disminuir los residuos electrónicos, el proyecto aborda directamente problemas ambientales críticos. Esta innovación es fundamental porque no solo ofrece una solución técnica, sino que representa un cambio de paradigma en cómo diseñamos y consumimos tecnología. Se alinea perfectamente con los ODS 9 y 12, y responde a la creciente demanda global por productos que minimicen su impacto ambiental. Es una innovación integral porque transforma tanto el producto como la consciencia del usuario sobre el consumo responsable.
+
+CÍRCULO DE ORO
+
+“Queremos crear un país más sostenible e inteligente. A través de innovación tecnológica con KINETIQ que cuenta con carga cinética y un compromiso total con el usuario y el planeta usando empaques 100% reciclables y priorizando la ergonomía en nuestros diseños,  Este reloj inteligente que se recarga solo con tu movimiento.”
+
+ESTUDIO TÉCNICO
+
+Ficha Técnica del Producto
+
+Nombre del producto: 
+KinetIQ
+
+Descripción general:
+KinetIQ es un sistema que integra sensores, microcontroladores y módulos de análisis para medir, transformar y registrar energía cinética en aplicaciones de experimentación, prototipado y desarrollo tecnológico. El producto permite registrar datos en tiempo real, procesarlos mediante software propio y generar reportes útiles para ingeniería, diseño y desarrollo de producto.
+
+Componentes principales:
+Módulo sensor cinético.
+Microcontrolador programable.
+Interfaz digital para transmisión de datos.
+Carcasa ergonómica impresa en 3D.
+Software de análisis (versión local o en nube).
+
+Usos previstos:
+Pruebas de prototipos.
+Experimentos de ingeniería.
+Aplicaciones didácticas y de investigación.
+
+Proceso de Producción
+
+El proceso se desarrolla en seis fases principales:
+
+Diseño y modelado
+Elaboración de planos, modelos CAD y esquemas electrónicos.
+
+Fabricación del módulo físico
+Impresión 3D de la carcasa.
+Corte y preparación de componentes electrónicos.
+Ensamble electrónico
+Soldadura de sensores.
+Integración del microcontrolador.
+Montaje del circuito en protoboard o PCB.
+
+Programación y configuración
+Carga del firmware.
+Calibración de sensores.
+Integración del software de análisis.
+
+Pruebas de funcionamiento
+Verificación de lectura de datos.
+Pruebas de resistencia y estabilidad.
+Ajustes finales.
+
+Empaquetado y documentación
+Manual de uso básico.
+Etiquetado técnico.
+
+Materia Prima Necesaria
+
+Sensores cinéticos (IMU, acelerómetros o giroscopios).
+Microcontroladores (RaspberryPI Nano u otro equivalente).
+Cables, conectores y terminales.
+PCB o protoboard.
+Filamento PLA/ABS para impresión 3D.
+Tornillería y sujetadores.
+Batería recargable.
+Componentes electrónicos menores (resistencias, capacitores, MOSFETs si aplica).
+
+Maquinaria y Equipo Necesario
+
+Impresora 3D FDM.
+Estación de soldadura.
+Multímetro digital.
+Fuente de alimentación regulada.
+Computadora para programación y modelado CAD.
+Estación de pruebas (banco de trabajo, herramientas manuales).
+Software CAD (Fusion 360 o SolidWorks).
+Software de programación (Arduino IDE, VS Code).
+
+Mano de Obra Necesaria (inicialmente)
+
+Perfil
+Funciones
+Cantidad
+Ing. de hardware
+Ensamble, pruebas eléctricas, calibración
+1
+Programador/a embebido
+Firmware y pruebas del sis
+1
+Diseñador/a industrial
+Modelos 3D, ergonomía
+1
+Técnic@ en prototipado
+Ensamble físico y pruebas básicas
+1
+Responsable de calidad
+Revisión funcional y documentación
+1
+
+
+Control de calidad
+
+Pruebas eléctricas: continuidad, voltajes, consumo.
+Pruebas funcionales: lectura correcta de los sensores.
+Pruebas mecánicas: resistencia de la carcasa y del ensamble.
+Calibración: ajuste de valores base y sensibilidad.
+Documentación: instructivo y reporte de pruebas.
+
+Layout del Área de Producción
+
+Capacidad de Producción
+
+Etapa
+Tiempo estimado por unidad
+Impresión de carcasa
+2-3 hrs
+Ensamble electrónico
+1 hra
+Programación
+30 min
+Pruebas y calibración
+45 min
+Empaquetado
+15 min
+
+
+Capacidad diaria por estación (8 h): ≈ 2–3 unidades completas, dependiendo de ajustes y tiempos de impresión.
+
+Con dos impresoras 3D y dos estaciones de ensamble, la capacidad puede duplicarse.
+
+
+FINANZAS
+
+Ingresos
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Equipo de trabajo
+
+
+
+
+Gastos
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Capital de trabajo
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Financiamiento
+
+
+
+
+
+
+
+
+
+Estados Proforma.
+
+Estado de resultados
+
+
+
+
+
+
+
+
+
+
+
+
+
+Balance general
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Flujo de efectivo
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Razones financieras
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ESTUDIO DE MERCADO
+Este producto pertenece al sector de wearables deportivos, un mercado en crecimiento que combina deporte, salud, tecnología y sostenibilidad
+Segmentación del mercado
+Base para la segmentación
+Posibles segmentos del mercado
+Geográfica
+ 
+Región
+Ciudad de México
+Ciudades cercanas a la CDMX, con alto nivel de urbanización como Puebla y Querétaro 
+Ciudades al norte del país, donde la industria y tecnología es fuerte 
+Ciudades al occidente como Guadalajara y León, ya que son estados emprendedores y con alto poder adquisitivo. 
+ 
+Tamaño de la ciudad o zona metropolitana
+Grandes zonas metropolitanas: CDMX, Guadalajara, Monterrey con mayor densidad poblacional, poder adquisitivo y canales de distribución.
+Ciudades medianas: Querétaro, León, Mérida con crecimiento económico y apertura a productos innovadores.
+Pequeñas ciudades y pueblos: podrían ser menos rentables inicialmente, pero útiles para pruebas piloto o estrategias de inclusión tecnológica.
+ 
+Urbana o rural
+Zonas urbanas: Principal mercado objetivo por el estilo de vida activo, mayor movilidad (lo que favorece la carga cinética), y acceso a electricidad.
+Zonas rurales: Segmento secundario, pero con potencial si se enfoca en la independencia energética del producto (ideal para lugares con acceso limitado a electricidad).
+ 
+Clima
+Templado a cálido: favorece el uso constante del reloj (menos ropa que lo cubra), lo que mejora la carga cinética.
+Frío: puede limitar el uso visible del reloj, pero no necesariamente su funcionalidad.
+Húmedo o lluvioso: se debe considerar la resistencia del producto al agua para estos mercados.
+ 
+Demográfica
+ 
+Ingreso
+ Arriba de 300,000 anuales
+ 
+Edad
+ Entre 15 y 40 años
+ 
+Sexo
+ Masculino y femenino
+ 
+Ciclo vital de la familia
+ Principalmente jóvenes solter@s
+ 
+Clase social
+ Para clase alta, media alta
+ 
+Educación
+  Preparatoria, licenciatura y posgrado
+ 
+Ocupación
+ Principalmente deportistas profesionales pero cualquier ocupación que lo pueda adquirir lo puede consumir (profesional, ama de casa, oficinista, obrero, estudiante, NINI, desempleado, etc)
+ 
+Origen étnico
+ Principalmente latino ya que de aquí es el producto pero cualquier origen étnico (africano, oriental, europeo, indigena, etc.)
+ 
+Psicográfica
+ 
+Personalidad
+ Competitivos y orientados a metas, autodisciplinados y persistentes, curiosos y analíticos
+ 
+Estilo de vida
+ Deportistas constantes enfocados en nadadores y atletas, activos y saludables, tecnológicos y conectados, personas outdoor y exploradoras, planificadores.
+ 
+Valores
+ Salud y bienestar integral, sostenibilidad y autonomía, innovación útil, autenticidad y superación personal.
+ 
+Por comportamiento
+ 
+Beneficios deseados
+Carga sin cables (energía cinética), sostenibilidad (materiales ecológicos, empaque reciclable/compostable), durabilidad y resistencia (sudor, agua, polvo), monitoreo de salud y deporte (frecuencia cardíaca, alertas de ritmo/tiempo, métricas de natación), precio accesible.
+Tasa de uso
+Usuarios deportistas (natación, corredores), usuarios preocupados por el medio ambiente, usuarios de tecnología wearable diaria.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Cuadro comparativo con los principales competidores del mercado
+
+
+
+Competencia 1: Xiaomi Mi Band
+Competencia 2: Apple Watch
+Competencia 3. Garmin
+Competencia 4: Sequent
+Competencia 5: Orient
+Competencia 6: Dynamo
+Descripción del producto o servicio que ofrece, marca
+Las Xiaomi Mi Band son una serie de monitores de actividad producidos por la empresa china Xiaomi desde 2014.​ Se trata de pequeños relojes inteligentes que incluyen funciones como medidores de la frecuencia cardiaca, número de pasos, ejercicio diario​ o del ciclo menstrual.
+El Apple Watch es un reloj inteligente que ofrece funciones de salud, comunicación y entretenimiento en la muñeca, permitiendo monitorear actividad física, frecuencia cardíaca y sueño, además de recibir notificaciones, hacer llamadas y escuchar música.
+Garmin es una empresa tecnológica estadounidense que se especializa en el diseño, fabricación y venta de productos con GPS y otros dispositivos para los sectores de automoción, aviación, náutica, deportes y actividades al aire libre
+Un Sequent es un reloj híbrido o inteligente que se recarga automáticamente con la energía del movimiento del cuerpo, a través de un sistema de carga cinética, y no necesita ser enchufado ni cambiar las baterías.
+Son relojes cronógrafos que funcionan con energía solar. Se alimenta convirtiendo la energía obtenida de la luz solar y otras fuentes de luz en energía eléctrica, por lo que no es necesario reemplazar las baterías.
+Un "dinamo electric charger" es un cargador que utiliza una dinamo para generar energía eléctrica a partir de la energía mecánica (como el movimiento de una manivela o de una bicicleta) y cargar dispositivos, como teléfonos o baterías. Estas dinamos se usan para obtener una fuente de energía portátil y autónoma, ideal para situaciones sin acceso a la red eléctrica tradicional, especialmente en actividades al aire libre o de cicloturismo.
+Presentación e imagen del producto y etiqueta
+
+
+
+
+
+
+
+Reloj inteligente de Apple orientado a salud, deporte y conectividad
+
+
+
+
+Precios al mercado
+$599 MXN
++$5000 MXN
+Elevado (+$4,000 MXN)
++$13,000 MXN
+$3500 - $6500
+200-1400
+Calidad, tiempos de entrega
+Calidad buena para el precio,
+tiempo corto de entrega y alta
+disponibilidad
+Calidad percibida alta, con entregas/recogida a tienda gestionadas desde el Apple Store online;
+Alta, rápida
+Alta, tiempos varian
+Alta, tiempos variables
+Calidad media, con tiempos de entrega rapidos o medios
+Ventaja competitiva
+Precio asequible, funciones de seguimiento de actividad completas (pasos, sueño, ritmo cardíaco), larga duración de la batería.
+Marca, prestigio. Ecosistema (iPhone, Fitness+, Health) y experiencia pulida.
+Marca, alto
+rendimiento
+Autocarga cinetica que elimina la
+necesidad de sercargado manualmente
+Relojes duraderos, con diseño y precios accesibles
+Son baratos, portatiles, convierten energia cinetica en electrica
+Puntos de venta
+Tiendas oficiales Xiaomi (Mi Store), grandes superficies de electrónica (online y offline), distribuidores autorizados.
+Apple Store (físico/online) y Distribuidores Autorizados
+Globales
+Globales
+Globales
+Globales
+Servicio postventa
+Garantía limitada, soporte técnico en línea y en tiendas, servicio de reparación.
+Garantía limitada de 1 año + AppleCare+
+Bueno
+Bueno y adecuado
+Bueno
+Medio
+País de origen y ubicación
+China, con sede en Pekín.
+Diseñado en EE. UU. (Cupertino). Ensamblaje mediante socios en Asia
+USA
+Suiza
+Japón y Tokio
+China
+Otros productos o servicios que ofrecen
+Redes Sociales: Twitter, Facebook, Instagram, YouTube (cuentas oficiales de Xiaomi).
+Apple Fitness+, iPhone, AirPods, Mac, etc.; servicios (Apple One, TV+, Music, etc.)
+Servicios de
+analítica
+Seguimientos de datos de salud y actividad
+Diversas líneas de relojes y accesorios
+Baterias portatiles
+Página web y redes sociales
+Web: https://www.mi.com/
+Facebook: https://www.facebook.com/XiaomiGlobal/
+Twitter (X): https://twitter.com/Xiaomi
+Instagram: https://www.instagram.com/xiaomi.global/
+https://www.apple.com
+https://www.instagram.com/apple?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==
+https://www.youtube.com/apple
+https://www.garmin.com/es-MX/
+sequentworld.com
+https://orient-watch.com/
+
+
+https://www.instagram.com/orientmex/
+https://a.co/d/2x41co5
+Tamaño de la empresa
+Una de las mayores empresas de tecnología del mundo.
+Muy grande: 161,000 empleados
+Grande
+Pequeña
+Grande
+Pequeña
+Otro punto que se quiera comparar, por ej.: Certificaciones, promociones, vinculaciones, clientes, envase, años en el mercado etc.
+Certificaciones de seguridad y calidad (CE, RoHS, etc.).
+Monitoreo de signos vitales: sueño, pulso, ritmo cardiaco
+Servicio de
+GPS y asesoría
+deportiva
+Destaca por ser sostenible al utilizar
+materiales reciclados y compensar su
+huella de carbono.
+Permanencia y crecimiento en el mercado frente a marcas reconocidas
+Promociones, precio, años en el mercado
+Cómo se promocionan, medios de promoción, imagen de promoción
+Descuentos en fechas especiales (Día del Soltero, Black Friday), ofertas de lanzamiento, paquetes con otros productos.
+Campañas audiovisuales de alto impacto (eventos Apple Events, YouTube), activaciones en tiendas, social orgánico/paid
+Patrocinios,
+redes sociales
+Campañas de financiación colectiva,
+blogs especializados y redes sociales.
+Radio y prensa escrita en campañas regionales.
+Revistas especializadas en relojería para posicionarse como una marca confiable y duradera.
+Publicidad en linea o redes sociales
+Otro punto que se quiera comparar
+Excelente relación calidad-precio.
+Aplicaciones destinadas a medir lo referente a actividades físicas
+Prestigio competitivo
+No se especializa en deportistas
+Su enfoque en la comunidad relojera
+Eficiente para generar
+energía
+Otro punto que se quiera comparar
+Gran comunidad de usuarios que desarrolla software y personalizaciones.
+Se pueden descaragar aplicaciones
+Herramientas de
+software avanzada
+Variedad de diseños
+Marketing de legado histórico
+Utilizado a nivel
+industrial
+Otro punto que se quiera comparar
+Su diseño es minimalista, ligero y discreto.
+Algunas versiones pueden actuar como si fuera un teléfono celular
+Alta precisión
+Muy alta calidad
+Tradición con posicionamiento moderno
+Requiere mantenimiento
+
+
+Conclusiones del análisis competitivo
+
+Nuestro producto sobresale por:
+
+Recarga cinética (diferenciador fuerte): casi ningún smartwatch combina autonomía con energía del movimiento.
+Enfoque en nadadores: el mercado de nadadores profesionales está subatendido.
+Sostenibilidad: ventaja creciente en consumidores jóvenes y responsables.
+Personalización visual: las marcas tradicionales no ofrecen diseños intercambiables tan amplios.
+
+Estrategias de mercadotecnia
+
+Estrategia de Posicionamiento: 
+
+Posicionar el producto como: “El smartwatch ecológico para atletas que se recarga con tu energía y te ayuda a entrenar mejor.”
+
+Elementos clave:
+
+Tecnología sustentable
+Autonomía casi ilimitada
+Precisión en natación y atletismo
+Diseño personalizable
+
+Estrategia de Producto:
+
+Correas intercambiables y personalizables (colores, texturas, edición deportiva).
+Modos avanzados de natación: conteo de brazadas, eficiencia, respiración.
+Machine Learning para rutinas personalizadas.
+App de acompañamiento con reportes de progreso y alertas de salud.
+Certificado de sostenibilidad.
+
+Estrategia de Precio
+
+Opciones:
+
+Penetración moderada: precio más bajo que Apple, cercano a Garmin medio.
+Justificación de valor: “Autonomía ilimitada + ML + especializado”.
+Versiones:
+Básico (solo actividad + salud)
+Pro (para atletas, con ML avanzado)
+Premium (diseño de lujo, materiales ecológicos avanzados)
+
+Estrategia de Fidelización:
+
+Badges y logros en la app.
+Actualizaciones y nuevos modos deportivos vía software.
+Programa de reciclaje de correas.
+Soporte premium para atletas avanzados.
+
+
+Estrategia de Promoción:
+
+1. Marketing digital
+Redes sociales deportivas: TikTok fitness, Instagram running/swimming, YouTube training.
+Videos demostrativos: “¿Cuánta energía generas al entrenar?”
+Campañas con atletas ecológicos e influencers del fitness.
+
+2. Branding
+Mensaje central: Tecnología que cuida tu rendimiento y al planeta.
+Certificaciones verdes en materiales y manufactura.
+
+3. Publicidad experiencial
+Pruebas en albercas olímpicas.
+Retos deportivos patrocinados.
+Gamificación: “Carga tu reloj con tus entrenamientos”.
+
+4. Relaciones públicas
+Reportes de impacto ecológico.
+Premios de innovación y sustentabilidad.
+
+
+ORGANIZACIÓN
+Nombre de la empresa: KinetIQ
+Logotipo:
+
+
+Organigrama:
+
+
+Misión:
+
+La misión de KinetIQ es desarrollar tecnología sustentable que aproveche la energía generada por el movimiento humano para ofrecer dispositivos inteligentes autónomos, eficientes y diseñados con ergonomía, reduciendo el impacto ambiental y mejorando el rendimiento y bienestar de los usuarios.
+
+Valores:
+
+Innovación tecnológica
+Impulsamos soluciones disruptivas que transforman la manera en que se alimentan los dispositivos inteligentes.
+Sostenibilidad
+Construimos productos que reducen residuos electrónicos y fomentan el consumo responsable.
+Autonomía energética
+Promovemos dispositivos que funcionan con energía limpia generada por el usuario.
+Compromiso con el usuario
+Diseñamos pensando en comodidad, ergonomía y necesidades reales.
+Calidad y precisión
+Garantizamos mediciones confiables y un desempeño óptimo en actividades deportivas y de salud.
+Responsabilidad social
+Fomentamos tecnología que contribuya al bienestar humano y al cuidado del planeta.
+
+BÚSQUEDA DEL NOMBRE EN MARCIA DEL IMPI Y A QUE CLASE APLICA
+
+Con el objetivo de verificar la disponibilidad de la denominación “KinetIQ” para su eventual registro como marca, se realizó una búsqueda fonética y textual en la base de datos MARCIA del Instituto Mexicano de la Propiedad Industrial (IMPI).
+
+Evidencia de la búsqueda realizada
+
+Resultado encontrado
+
+Análisis de clases aplicables al proyecto
+La marca encontrada se encuentra registrada únicamente en la clase 35, que corresponde a: Servicios de publicidad, gestión y administración de negocios.
+Este giro no coincide con las actividades del nuestra marca, KinetIQ, que se orienta al diseño, desarrollo e implementación de soluciones tecnológicas, prototipado y servicios de ingeniería.
+
+Por lo anterior, la marca encontrada no genera conflicto directo, ya que opera en una clase distinta y en un sector diferente.
+
+Clases recomendadas para registrar la marca del proyecto
+Con base en la naturaleza del proyecto, las clases adecuadas serían:
+Clase 9 — Productos electrónicos, hardware y software
+Incluye:
+Dispositivos electrónicos
+Sensores
+Equipos tecnológicos
+Software descargable
+
+
+Clase 42 — Servicios de ingeniería, desarrollo y diseño tecnológico
+Incluye:
+Desarrollo de software
+Diseño industrial
+Prototipado
+Consultoría en ingeniería
+Investigación científica y tecnológica
+
+
+Estas clases representan con mayor precisión las actividades actuales y previstas de KinetIQ, e indican que la denominación puede registrarse sin entrar en conflicto con la marca existente en clase 35.
+La búsqueda realizada en MARCIA confirma que la denominación “KinetIQ” es potencialmente registrable en las clases 9 y 42, ya que no existen marcas previas idénticas o similares registradas en dichos rubros. La única coincidencia identificada se ubica en la clase 35, correspondiente a publicidad y administración, lo cual no afecta el ámbito tecnológico del presente proyecto.
+
+OPCIONES DE FINANCIAMIENTO
+Aplicaríamos a una combinación de opciones de financiamiento que se ajustan al carácter tecnológico, deportivo y sustentable del proyecto. En primer lugar, buscamos programas de innovación tecnológica y fondos públicos de prototipado (como CONACYT y Nafin), ya que apoyan directamente el desarrollo de hardware con impacto ambiental. También aplicaríamos a aceleradoras de emprendimiento y programas de incubación como MassChallenge o Techstars, que nos permitirán fortalecer el modelo de negocio y conectar con inversionistas. Si nos animamos tempranamente a lanzar nuestro prototipo, incluso podemos consultar la incubadora de proyectos de la UNAM, especialmente el de la facultad de ingeniería para que nos oriente más sobre cómo tener éxito en el lanzamiento del producto y qué pasos deberíamos seguir después.
+Una vez validado el prototipo, recurriremos a capital semilla y ángeles inversionistas especializados en wearables, junto con plataformas de crowdfunding como Kickstarter para asegurar la producción inicial mediante preventas. Finalmente, explicaremos alianzas estratégicas con marcas deportivas y convocatorias de sostenibilidad, pues nuestro reloj —al funcionar con energía cinética y materiales ecológicos— encaja perfectamente en iniciativas que impulsan tecnología limpia y deporte. Esta combinación nos permite reducir riesgo, validar el mercado y asegurar recursos para escalar el proyecto de forma sostenible.
+
+APRENDIZAJE DE CADA UNO DE LOS MIEMBROS DEL EQUIPO
+
+¿Qué fue el trabajo que aporté al equipo?
+¿Qué nuevas habilidades descubrí en mí?
+¿Qué nuevos conocimientos obtuve en todo el semestre?
+¿Cuál fue mi aprendizaje y experiencia al trabajar en equipo?
+
+Andrea Campos Urbina 
+
+La realización del proyecto fue una experiencia enriquecedora para mi formación académica, ya que me permitió adquirir y reforzar conocimientos esenciales para consolidar mi perfil profesional. Mi participación abarcó diversas áreas: inicialmente, desempeñé el rol de mediadora en la definición de la idea central, equilibrando las propuestas del equipo para lograr un proyecto innovador y alineado con las necesidades del mercado. 
+
+Además, colaboré en la elaboración de entregables, la gestión y división de actividades, así como en la revisión de avances, lo que resultó fundamental dada la diversidad de agendas del equipo. En este trabajo y para gestionar al equipo, también fue evidente el invaluable apoyo y proactividad de  mi compañera Melissa, quien fue clave para guiar al equipo hacia los objetivos.
+También participé en la aplicación de encuestas, estudios de mercado, desarrollo del modelo Canvas y otras herramientas estratégicas. Sin embargo, considero que mi mayor aporte fue en la realización de entrevistas, ya que implicó salir de mi zona de confort para interactuar con personas externas y obtener información valiosa para el proyecto.
+
+Entre las habilidades que descubrí en mí destacan, la comunicación efectiva, la delegación de tareas, la toma de decisiones bajo incertidumbre y el trabajo colaborativo. Asimismo, desarrollé competencias técnicas como análisis de precios, estudios de mercado y búsqueda de marcas en el IMPI, e incluso aprendí a invertir mi dinero de la mejor manera, todas esenciales para mi formación como ingeniera y como persona.
+
+Durante el semestre obtuve conocimientos relevantes, como la segmentación de mercado (geográfica, demográfica, psicográfica y por comportamiento), tipos de innovación y estrategias de mercadotecnia aplicadas a productos. También comprendí la importancia de proteger la propiedad intelectual mediante registros oficiales.
+
+En cuanto al trabajo en equipo, aprendí que contar con al menos una persona comprometida es vital para generar inercia y motivar al resto. Reconocí la necesidad de fomentar sentido de pertenencia y responsabilidad en los compañeros, así como prever contingencias ante posibles incumplimientos. Aunque no fue el mejor equipo en términos de disposición, esta experiencia me enseñó a manejar situaciones reales que enfrentaré en el ámbito profesional.
+
+Finalmente, me gustaría agradecer a la profesora, cuya guía constante y metodología didáctica hicieron que la materia fuera dinámica y provechosa. Estoy agradecida por los aprendizajes obtenidos, que sin duda aplicaré en mi vida profesional.
+
+Jimenez Alejandres Melisa Ixchel 
+Participé activamente en las entrevistas a usuarios potenciales y en el diseño del cuestionario. Colaboré en la investigación de mercado, analizando competidores y sus estrategias. Aporté ideas para el diseño del prototipo y el empaque sostenible, y me involucré en la elaboración del modelo Canvas y las estrategias de mercadotecnia, siempre manteniendo coherencia con nuestros valores de sostenibilidad.
+Descubrí una mayor capacidad de organización para manejar múltiples tareas y fechas límite. Aprendí a comunicarme efectivamente con diferentes perfiles de personas durante las entrevistas, adaptando mi lenguaje según el entrevistado. Desarrollé habilidades de análisis de datos al interpretar encuestas y encontrar patrones relevantes. Me sorprendió mi facilidad para conectar conceptos técnicos con necesidades reales del mercado.
+Aprendí el proceso completo de creación de una empresa, desde identificar un problema hasta validar un prototipo. Conocí herramientas como el modelo Canvas, el círculo de oro y los tipos de innovación. Entendí cómo un proyecto empresarial puede contribuir a los ODS y adquirí conocimientos sobre estudios de mercado, análisis financiero, estrategias de mercadotecnia y opciones de financiamiento para startups tecnológicas.
+Aprendí que la diversidad de ideas enriquece enormemente un proyecto y que escuchar activamente es fundamental. Descubrí cómo manejar conflictos de manera constructiva y buscar consensos en momentos de presión. La comunicación constante y clara fue clave para mantenernos alineados. Esta experiencia me enseñó que el éxito depende de la capacidad del equipo para trabajar coordinadamente hacia un objetivo común, y me llevo la confianza de que puedo emprender proyectos ambiciosos con el apoyo adecuado.
+
+Ramírez Domínguez Karla Jazmín
+
+En cuanto a lo que aporté al equipo: Inicialmente la idea de este producto yo la propuse, ya que siempre he tenido la idea de poder aprovechar al máximo lo que tenemos y una cosa es la energía que producimos al movernos, de ahí que se me viniera a la mente un producto que pudiera hacer uso de la misma. En cada sección del trabajo tuve un aporte, comenzando con entrevistas, en donde no solo entrevisté a posibles clientes potenciales, sino que también a un ingeniero mecatrónico que nos ayudó bastante en el desarrollo del proyecto gracias a sus ideas y conocimientos en tecnología. Personalmente me centré en la parte tecnológica del producto, indagando mayormente en cómo podríamos realizar su implementación tanto en la parte física que es el hardware, como en el software, obteniendo con esto el personal, maquinaria, presupuesto y demás características necesarias para la implementación del producto. Finalmente investigando un poco más en internet ayudé con el modelo de negocios y la delimitación del mercado, así como también en la parte de la financiación.
+
+En cuanto a las nuevas habilidades: Que puedo adentrarme a la investigación de un tema tanto como las fuentes de libre consulta me lo permitan, que puedo manejar mis tiempos y que puedo trabajar bajo presión. Además, ahora inspecciono con más cuidado cómo es que funcionan los relojes inteligentes, puedo deducir, por ejemplo, el funcionamiento del mío y es interesante saber sobre él y sobre el funcionamiento de todos los smartwaches en general. Además de que descubrí que puedo ser capaz de desarrollar cualquier idea de negocio.
+
+En cuanto a los nuevos conocimientos y aprendizajes adquiridos:  Fueron bastantes, principalmente relacionados a temas de emprendimiento para la venta de un producto o servicio, aprendí sobre todos los pasos que se deben considerar para poder lanzar un producto o un servicio al mercado, desde comenzar a ver las necesidades de la población, comenzar a ver qué opinaría un target de un determinado producto, iniciar con la lluvia de ideas, con el desarrollo del prototipo, saber sobre el mercado, delimitar el público objetivo, estrategias de marketing, hasta asuntos más profesionales como la parte administrativa, sobre trabajadores y maquinaria, sobre asuntos legales, sobre asuntos contables y sobre cómo lograr un financiamiento. Me gustó la parte de cuando vimos los diferentes tipos de emprendimiento y ejemplos de cada uno de ellos, lo que me hizo darme cuenta que literalmente podemos emprender de cualquier cosa. Uno de los aprendizajes más significativos fue cuando nos enseñó sobre la parte contable y económica.
+Reforcé mi creencia que una buena comunicación y coordinación son esenciales para poder realizar cualquier trabajo en que se involucren distintos puntos de vista, opiniones, creencias y diversidades. También aprendí que tener a diferentes personas con diferentes especializaciones es muy útil para poder emprender una nueva idea, siempre y cuando todos se alineen a los mismos objetivos. Finalmente desarrollé bastante mi sentido de tolerancia.
+
+Olivares López Braulio Humberto
+
+Aporte al equipo: Principalmente en muchas de las cosas fui un apoyo que ayudaba generalmente en las actividades que teníamos que hacer, generando imágenes con IA, proporcionando preguntas en las encuestas, investigando lo que se necesitará, corrigiendo errores en los documentos, dando ideas y apoyando en todo lo que se tenía que realizar, ya que al ser de 3er semestre no podía ayudar tanto en el desarrollo tecnológico del smartwatch, ni en preguntas o ideas muy técnicas, también realizaba las actividades que dependen de que todos lo integrantes realicen algo como las encuestas, donde realice mis entrevistas y encuestas a gente que conocía que podían ser clientes potenciales y realizando una entrevista a una nutriologa y deportista que nos podía aportar sobre los signos vitales que el reloj registrara.
+
+Nuevas habilidades que descubrí en mí: descubrí que puedo organizar mejor mis tiempos para entregar mis tareas o trabajos, que puedo trabajar de buena manera bajo presión, también que puedo participar un poco más para poder expresar mis ideas y como las comunicó, descubrí que puedo seguir una conversación donde se tiene que preguntar sin ser muy pesado como en las entrevistas, también que puedo analizar bastante las gráficas para encontrar cosas que tienen en común la gente y cómo se relacionan con lo que quieren. 
+
+Nuevos conocimientos: Obtuve varios conocimiento, tanto los que descubrí con mis habilidades, como también cómo se organiza una empresa o que se necesita para poder seguir adelante, asi como tambien que las empresas aunque ya sean grandes si se tiene una mala gestión pueden quedar en bancarrota, así que se necesitan bastantes formas creativas de publicidad y venderle a los clientes que más te podrían comparar y adaptarse un poco a lo que el cliente le gustaría, sin perder el sello de la marca o tu objetivo principal como empresa, también que tiene que haber un balance entre tus gastos que se generan en la empresa y tus ganancias, otra cosa importante para que una empresa funcione es que tiene que ser algo innovador ya que eso llama más la atención y es algo nuevo en el mercado, así como también que se tiene que guardar en secreto como funciona esa innovación o protegerla.
+
+Mi aprendizaje y experiencia en el trabajo en equipo: Realmente en el trabajo en equipo aprendí mucho, tanto como llevarme con ellos para poder generar un solo trabajo en el que todos pongan de su parte, como todos tienen diferentes tiempos en el dia en los que trabajan, por lo que también me tengo que adaptar a esos horarios, y al yo ser de 3er semestre y mis compañeros de semestres más avanzado aprendí mucho de sus carreras y muchas cosas que tienen que ver con mi carrera como de ciberseguridad, de inteligencias artificiales, mucho conceptos en ingeniería como en el área de ventas o el mercado, y en general aprendí muchas cosas varias.
+
+Treviño Selles Jorge Eithan
+
+Mi aportación combinó mi perfil técnico con mi experiencia personal. Me encargué del estudio técnico, en especial de la parte del Layout y la propiedad intelectual ante el IMPI para la protección de la marca. Aporté conocimientos en sistemas operativos e ingeniería de datos para definir la viabilidad del software del reloj y recomendaciones de compatibilidad. Además, utilicé mi experiencia como maratonista para validar que las funcionalidades clave realmente necesita un deportista, asegurando que el producto resolviera frustraciones reales del usuario.
+
+Descubrí que tengo la habilidad de traducir problemas técnicos en soluciones de negocio; puesto que ahora puedo darle una estructura más sólida a mis ideas, lo que permite presentar con claridad los costos y beneficios de un proyecto. De este modo, los proyectos no sólo se quedan en la factibilidad técnica, sino también se toma en cuenta su impacto económico y operativo.
+ 
+Durante este semestre adquirí conocimientos fundamentales que complementan mi formación de ingeniería y emprendimiento, específicamente en el aspecto legal, el registro y posicionamiento de marca, entendiendo la importancia de proteger la innovación y el valor de las ideas. Aprendí sobre los conceptos básicos de impuestos e inversiones, y sobre todo, entendí el proceso metodológico para la toma de decisiones estratégicas dentro de la gestión de un proyecto empresarial.
+
+Este trabajo en equipo fue una experiencia de adaptación y crecimiento: inicialmente fue complicado porque nuestras ideas chocaban bastante debido a nuestros diferentes perfiles, sin embargo, una vez que logramos encontrar un punto en común, la dinámica se volvió una experiencia grata, multidisciplinaria e incluso democrática. Aprendí que la fricción inicial es parte del proceso creativo y que, al superarla, el resultado es mucho más completo gracias a las distintas perspectivas.
+
+¿Qué podemos concluir todo el equipo en la realización de este proyecto? 
+
+Podemos concluir en equipo que este proyecto nos ayudó a todos a aprender de una manera teórica y práctica cómo se genera una empresa, desde cómo seleccionamos la idea de la problemática que queremos resolver en el mundo y cómo a partir de esta idea generamos un producto que vendemos para reducir o solucionar esa problemática, a partir de ahí llevamos a cabo el refuerzo de nuestra idea constantemente y la fuimos puliendo, observando si es viable o innovador, hasta tener el producto final el cual por medio de encuestas y recurrir a la sociedad ya tenía una buena aceptación, donde también aprendimos a analizar más económicamente o de manera más técnica la empresa para que pudiera salir adelante y no quedar en quiebra desde el principio o después, pudiendo pedir una financiación ya que somos estudiantes que no tiene un gran patrimonio, así como asistir a instituciones que nos ayuden a hacer crecer la empresa, como lo es la incubadora UNAM de innovaUNAM, teniendo unas buenas bases y un objetivo claro desde el principio. 
+
+Después de todo este análisis pudimos ver que nuestra empresa KINETIQ es bastante viable si la sacamos de este documento al mundo real, ya que conseguimos un producto innovador que soluciona las problemáticas que planteamos, un producto que la sociedad acepta y le llama la atención gracias a las encuestas, y aunque al principio puede haber pérdidas, después de un año tendríamos bastantes ganancias como lo pudimos observar en las finanzas y en el estudio técnico y de mercado, claramente siguiendo las leyes que México u otros países imponen para llevar un mejor control en las empresas, y aunque ya exista una marca llamad KINETIQ en México, esta no es de la misma clase que nuestra marca, por lo que podríamos seguir sin problema con el registro de nuestras marca KINETIQ y hacer todo bien para que nuestra empresa no se pierda, ni se desvie nuestro objetivo como empresa.
+
+
+
+FUENTES CONSULTADAS
+Basel Convention. (s.f.). E-wast overview. Convenio de Basilea. Recuperado el 17-Sep-2025, de  https://www.basel.int/implementation/ewaste/overview/tabid/4063/default.aspx.
+European Commision. (s.f.). Waste from Electrical and Electronic Equipment (WEEE). Comisión Europea. Recuperado el 17-Sep-2025, de https://environment.ec.europa.eu/topics/waste-and-recycling/waste-electrical-and-electronic-equipment-weee_en.
+Reuters. (2024, 20 marzo). World 'losing the battle' against electronic waste, UN finds. Reuters. Recuperado el 17-Sep-2025, de https://www.reuters.com/sustainability/world-losing-battle-against-electronic-waste-un-finds-2024-03-20.
+Seiko Watch Corporation. (s. f.). Kinetic — Seiko knowledge. Seiko. Recuperado el 17-Sep-2025, de https://www.seikowatches.com/us-en/customerservice/knowledge/kinetic-knowledge.
+Citizen Watch Co. (s. f.). Eco-Drive. Citizen. Recuperado el 17-Sep-2025, de https://www.citizenwatch.com/us/en/collection/eco-drive/ . citizenwatch.com
+Exeger AB. (2025). Exeger and Hama bring self-charging innovation to market (comunicado). Exeger. Recuperado el 17-Sep-2025, de https://www.exeger.com/press-release/exeger-and-hama-bring-self-charging-innovation-to-market-new-solar-powered-accessories-now-available-in-stores/ .
+Kinetron. (s. f.). Motion-based energy harvesting systems. Kinetron. Recuperado el 17-Sep-2025, de https://www.kinetron.eu/.
+EnOcean GmbH. (s. f.). Energy harvesting. Enocean. Recuperado el 17-Sep-2025, de https://www.enocean.com/en/technology/energy-harvesting/ .
+Bionic Power. (s. f.). Bionic Power — knee energy harvesting. Bionic Power. Recuperado el 17-Sep-2025, de https://bionic-power.com/.
+Polaris Market Research. (2024). Kinetic energy harvesting wearables market — company insights. Polaris. Recuperado el 17-Sep-2025, de https://www.polarismarketresearch.com/industry-analysis/kinetic-energy-harvesting-wearables-market.
+Wired. (2025). TAG Heuer revamps its F1 watch with solar features (ejemplo de adopción comercial). Wired. Recuperado el 17-Sep-2025, de https://www.wired.com/story/this-is-how-tag-heuer-revamped-its-iconic-f1-2025-watch .
+INEGI. (2024, 13 junio). ENCUESTA NACIONAL SOBRE DISPONIBILIDAD y USO DE TECNOLOGÍAS DE LA INFORMACIÓN EN LOS HOGARES (ENDUTIH) 2023. Recuperado 14 de septiembre de 2025, de https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2024/ENDUTIH/ENDUTIH_23.pdf 
+Kochuparambil, B. (2025). IEEE 802 LMSC. IEEE. Recuperado el 17 de septiembre de 2025, de https://www.ieee802.org.
+La humanidad generó 62 millones de toneladas de desechos electrónicos en 2022. (2024, 20 marzo). Noticias ONU. https://news.un.org/es/story/2024/03/1528476 
+Mercado global de relojes inteligentes | Tamaño de la industria, participación, crecimiento, informe, análisis 2025-2034. (s. f.). Expert Market Research. https://www.informesdeexpertos.com/informes/mercado-de-relojes-inteligentes  
+Global Growth Insights. (2025, 14 septiembre). Mercado de relojes inteligentes. https://www.globalgrowthinsights.com/es/market-reports/smartwatches-market-110996  
+Ali, A., Iqbal, S., & Chen, X. (2024). Recent advances in piezoelectric wearable energy harvesting based on human motion: Materials, design, and applications. Energy Storage Materials, (esr.101422). https://doi.org/10.1016/j.esr.2024.101422
+Bassani, G., et al. (2015). Human motion energy harvesting using a piezoelectric patch. PubMed. https://pubmed.ncbi.nlm.nih.gov/26737431/
+Chen, Y., Wang, J., Yu, C., Gao, W., & Qin, X. (2019). FedHealth: A Federated Transfer Learning Framework for Wearable Healthcare. arXiv. https://arxiv.org/abs/1907.09173
+
+
+
